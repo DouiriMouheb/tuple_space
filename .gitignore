@@ -1,0 +1,30 @@
+﻿# Compiled bytecode
+*.beam
+
+# Erlang crash dumps
+erl_crash.dump
+erl_crash.dump.*
+
+# Log files
+*.log
+
+# rebar3 build artifacts
+_build/
+.rebar/
+deps/
+rebar.lock
+
+# Test helper / scratch modules (generated during distributed testing)
+node1_test.erl
+node2_test.erl
+node1_test.beam
+node2_test.beam
+
+# Editor / OS artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+/old
+*.md
